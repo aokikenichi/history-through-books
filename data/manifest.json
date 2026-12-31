@@ -1,0 +1,93 @@
+{
+  "version": "1.0.1",
+  "updated": "2026-12-30",
+  "language": "ja",
+  "files": {
+    "events": {
+      "path": "events.json",
+      "count": 374,
+      "sha256": "3b122f8e1a2680a8f5032d2fd25f48495404cc2e4132f386e016f507473c014e"
+    },
+    "books": {
+      "path": "books.json",
+      "count": 812,
+      "sha256": "d66ef829326acba0d2ede4f436be76ef8bc7b78431428f786cc2982f4093e213"
+    },
+    "editions": {
+      "path": "editions.json",
+      "count": 815,
+      "sha256": "f7f721315b87be4878b68bffe0350b207aafb609f91c84a7b3bb7fee8cab91bf"
+    },
+    "contributors": {
+      "path": "contributors.json",
+      "count": 998,
+      "sha256": "fde452593fa18c21673bf8734f2b015fe377971fe147abad8d1fc535c35ff269"
+    },
+    "book_contributors": {
+      "path": "book_contributors.json",
+      "count": 1179,
+      "sha256": "e1d5d79141385596e3b9566a20d1340e88be384f1dac7152d1a04d8c8ad8afc4"
+    },
+    "event_book_links": {
+      "path": "event_book_links.json",
+      "count": 860,
+      "sha256": "07bff70026b60ed544500c05d77a7c501c043352347998409b30387e9fc60455"
+    },
+    "event_relations": {
+      "path": "event_relations.json",
+      "count": 60,
+      "sha256": "5cfa8955707e77126aaf8f994cedc3b200371d660b9cfef6dcab327146e665ef"
+    },
+    "sources": {
+      "path": "sources.json",
+      "count": 892,
+      "sha256": "6eb0bb4493af38458923e899ccc68e30c1dce6ea1d715ec1bf66316c3ddc2aed"
+    },
+    "event_sources": {
+      "path": "event_sources.json",
+      "count": 721,
+      "sha256": "dec57faa9f2589200afe18a1dce036443c718839eea8f18ad9237ea4a9f5f7d8"
+    },
+    "book_sources": {
+      "path": "book_sources.json",
+      "count": 2484,
+      "sha256": "4d527e5622f7b0e0438bd18915806983e55c100c28218a71469091c8507ae1f2"
+    },
+    "statistics": {
+      "path": "statistics.json",
+      "count": 17,
+      "sha256": "839fe6754467aac29b81e8bfec4d942fab710d1a5bd3462f2571d899599ed292"
+    },
+    "taxonomies": {
+      "path": "taxonomies.json",
+      "count": 14,
+      "sha256": "6bac8e16c7b0916f668631b07cc63139a4773889662b5a5c6c6dff3134a0ba67"
+    },
+    "search_index": {
+      "path": "search_index.json",
+      "count": 2184,
+      "sha256": "ffe0f21477d003d5167ff525f777e36ceaf018000e4cb43d1182a358ad7e8538"
+    },
+    "regions": {
+      "path": "regions.json",
+      "count": 21,
+      "sha256": "9bb139b9edfcbf2d882d5fc433fe55f939dbce7a17c2f14b1c7c097925410bbb"
+    },
+    "reading_pairs": {
+      "path": "reading_pairs.json",
+      "count": 18,
+      "sha256": "027fa1f048e0296ee8886bf64d19b317d6a605154dc126a848415b156f9ea9e7"
+    },
+    "reading_journeys": {
+      "path": "reading_journeys.json",
+      "count": 12,
+      "sha256": "d056fb07ad87c30c35d0eb4ad9e136fb918e39cb4f2a1650f67deaca03d47748"
+    },
+    "featured_content": {
+      "path": "featured_content.json",
+      "count": 4,
+      "sha256": "657a59fad6fda9407fc5aed399ca4aca63885be14b9c517fa5fa504a812c9dab"
+    }
+  },
+  "revised": "2026-12-31"
+}
