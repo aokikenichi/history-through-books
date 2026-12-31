@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "updated": "2026-12-30",
   "language": "ja",
   "files": {
@@ -16,7 +16,7 @@
     "editions": {
       "path": "editions.json",
       "count": 815,
-      "sha256": "f7f721315b87be4878b68bffe0350b207aafb609f91c84a7b3bb7fee8cab91bf"
+      "sha256": "c2b20a422785e6c506bcd79e0c858200dc4c64ccee7478372b6d1b8405c15f54"
     },
     "contributors": {
       "path": "contributors.json",
@@ -41,7 +41,7 @@
     "sources": {
       "path": "sources.json",
       "count": 892,
-      "sha256": "6eb0bb4493af38458923e899ccc68e30c1dce6ea1d715ec1bf66316c3ddc2aed"
+      "sha256": "7c21e3c3aae8abd9e4673f688ec8b4956f25f2b66149bf6218deac754bde7f36"
     },
     "event_sources": {
       "path": "event_sources.json",
@@ -89,5 +89,6 @@
       "sha256": "657a59fad6fda9407fc5aed399ca4aca63885be14b9c517fa5fa504a812c9dab"
     }
   },
-  "revised": "2026-12-31"
+  "revised": "2026-12-31",
+  "link_revision": "2027-01-01"
 }
